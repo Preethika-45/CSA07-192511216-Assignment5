@@ -1,0 +1,11 @@
+SMTP sequence:
+220 greeting; EHLO; 250; MAIL FROM; 250; RCPT TO; 250; DATA; 354;
+message body and terminating dot; 250 accepted; QUIT; 221.
+
+POP3 delete-after-download can remove the server copy after the first device downloads it.
+IMAP synchronises messages, folders and flags across devices.
+
+FTP active mode requires a server-initiated data connection; passive mode lets the client
+initiate both connections. SFTP uses SSH encryption; HTTPS uses TLS.
+SNMP GET reads a MIB object/counter; TRAP asynchronously reports an event.
+Browser timing phases include DNS, connect, TLS, TTFB and content download.

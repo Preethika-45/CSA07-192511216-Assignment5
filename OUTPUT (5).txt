@@ -1,0 +1,4 @@
+$ Defensive capacity calculations
+Half-open queue fill estimate: 1024 / 60 = 17.07 per second
+Fourfold queue estimate: 4096 / 60 = 68.27 per second
+Recommended controls: SYN cookies, upstream scrubbing, CDN/WAF, rate limits and monitoring.

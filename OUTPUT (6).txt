@@ -1,0 +1,8 @@
+$ python network_simulation.py
+Scenario                  User Mbps  Utilisation  Estimated RTT ms
+baseline                      8.00        80.0%             120.0
+reduced_bandwidth             2.00       100.0%            2040.0
+higher_delay                  8.00        80.0%             280.0
+more_users                    2.50       100.0%            2040.0
+bulk_download_competes        2.00       100.0%            2040.0
+Priority queue example: voice is served first; bulk flow receives residual capacity.

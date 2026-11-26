@@ -1,0 +1,12 @@
+A1.1 Delay:
+Transmission = 12,000 bits / 100 Mbps = 0.12 ms.
+Propagation = 2,000 km / 2e8 m/s = 10 ms.
+Queueing = 3*0.5 = 1.5 ms; processing = 3*0.1 = 0.3 ms.
+Total = 11.92 ms. At 1 Gbps total = 11.812 ms.
+
+A1.2 BDP:
+1 Gbps * 80 ms = 80 Mb = 10 MB.
+64 KiB window throughput = 65,536*8/0.08 = 6.5536 Mbps.
+
+A1.3 Targets are documented in the appended solution document. Use ping, traceroute,
+iperf3, Wireshark, SNMP and a simulator according to the metric being tested.

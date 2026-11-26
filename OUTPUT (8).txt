@@ -1,0 +1,4 @@
+$ Final engineering decision
+Prioritise CDN + regional servers + bounded voice QoS + WAF/upstream DDoS scrubbing.
+Use measured peak utilisation and regional RTT to size capacity; do not rely on bandwidth
+upgrades alone. Re-test after changes and retain raw evidence.

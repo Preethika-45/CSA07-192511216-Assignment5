@@ -1,0 +1,4 @@
+The written firewall table has an allow-any TCP/22 rule before the deny-any TCP/22 and
+internal-only allow rule. The deny and internal-only rule are shadowed. Correct order:
+HTTPS allow; SSH allow from 10.1.0.0/16; SSH deny from all other sources; intended DNS
+allow; default deny. The Python code implements this corrected first-match policy.

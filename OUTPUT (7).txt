@@ -1,0 +1,12 @@
+$ python impairment_model.py
+Added delay  Loss  Modelled one-way delay  Expected received packets
+         50     1%               90.0 ms                  990
+         50     5%               90.0 ms                  950
+         50    10%               90.0 ms                  900
+        150     1%              190.0 ms                  990
+        150     5%              190.0 ms                  950
+        150    10%              190.0 ms                  900
+        300     1%              340.0 ms                  990
+        300     5%              340.0 ms                  950
+        300    10%              340.0 ms                  900
+This is a deterministic impairment illustration, not a real TCP/VoIP measurement.

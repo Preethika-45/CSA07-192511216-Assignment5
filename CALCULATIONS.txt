@@ -1,0 +1,10 @@
+Package = 4 GB = 32 Gb; 20 centres.
+Client-server: 20*32 Gb / 100 Mb/s = 6,400 s = 106.7 min.
+P2P aggregate upload = 100 + 20*20 = 500 Mb/s.
+P2P lower bound = 20*32 Gb / 500 Mb/s = 1,280 s = 21.3 min.
+Each centre's 50 Mb/s receive lower bound = 640 s.
+
+G.711: 20 ms packet interval => 50 packets/s.
+Payload = 64 kbps*0.020s = 160 bytes; plus 40-byte IP/UDP/RTP headers.
+Bandwidth = 200*8*50 = 80 kbps per direction.
+Theoretical 2 Mbps capacity = 25 calls; practical capacity should be lower.

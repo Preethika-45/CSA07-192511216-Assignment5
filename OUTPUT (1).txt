@@ -1,0 +1,6 @@
+$ Protocol analysis output
+SMTP dialogue: 220 -> EHLO/250 -> MAIL FROM/250 -> RCPT TO/250 -> DATA/354
+-> message/. -> 250 -> QUIT/221
+POP3 delete-after-download: server copy may be removed after first download.
+IMAP: server-side mailbox synchronisation across devices.
+SNMP GET: returns requested interface counter; TRAP: asynchronous link event.

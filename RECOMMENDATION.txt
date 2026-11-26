@@ -1,0 +1,7 @@
+1. CDN for recorded lectures and package distribution.
+2. Regional application/media servers for international live classes.
+3. QoS with bounded priority for voice and fair queuing for other traffic.
+4. Managed WAF and upstream DDoS scrubbing; SYN cookies and least-privilege firewall.
+5. Use SNMP, ping, traceroute, iperf3 and Wireshark for ongoing monitoring.
+6. Double-capacity planning must be based on measured peak traffic, RTT, jitter, loss and
+   utilisation; repeat tests after each upgrade.

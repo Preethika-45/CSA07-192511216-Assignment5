@@ -1,0 +1,5 @@
+Simplified half-open connection queue estimate:
+1,024 slots / 60 seconds = 17.07 half-open connections per second.
+Fourfold queue capacity: 4,096 / 60 = 68.27 per second.
+This is a defensive capacity calculation only, not a traffic-generation procedure.
+Use SYN cookies, upstream DDoS scrubbing, CDN/WAF, appropriate rate limits and monitoring.

@@ -1,0 +1,7 @@
+$ Calculated output
+Client-server distribution: 6400 s = 106.7 minutes
+P2P aggregate upload lower bound: 1280 s = 21.3 minutes
+Per-centre receive lower bound: 640 s = 10.7 minutes
+G.711 packets per second: 50
+Bandwidth per call per direction: 80 kbps
+Theoretical calls on 2 Mbps: 25 (practical number should be lower)
